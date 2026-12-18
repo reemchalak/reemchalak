@@ -21,7 +21,6 @@
 
 💬 Ask me about **Machine Learning & Artificial Intelligence** 👀
 
-<img src="images/computergif.gif" height="22px" width="22px" align="center" alt="Computer"/> 
 Currently exploring **Machine Learning, Deep Learning & Data Science**
 
 💞 <i> Creativity is Intelligence having fun </i> 💞
